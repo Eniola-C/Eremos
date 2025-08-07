@@ -1,17 +1,17 @@
-# Eremos
+# 🛰️ Eremos
 
 ![Eremos](docs/banner2.png)
 
-**Autonomous swarm agents for early on-chain signal detection**
+**Autonomous Swarm Agents for Early On-chain Signal Detection**
 
-Eremos is a lightweight framework for deploying modular agents that monitor blockchain activity - tracking wallet clusters, mint patterns, and contract anomalies.
-Designed for devs who want low-noise, early signals embedded into their workflows.
+> *Eremos is a lightweight framework for deploying modular agents that monitor blockchain activity - tracking wallet clusters, mint patterns, and contract anomalies.*
+> Designed for devs who want **low-noise, early signals** embedded into their workflows.
 
 ---
 
 <p align="center">
   <img src="docs/therontphd2.png" alt="Agent Theron" width="155"/><br/>
-  <em>Theron - Agent (000)</em>
+  <em><strong>Theron</strong> – Agent 000</em>
 </p>
 
 **Meet Theron - Agent-000**  
@@ -19,11 +19,11 @@ Designed for devs who want low-noise, early signals embedded into their workflow
 Modular and extendable by design.*
 
 
-**Agent-001 Coming Soon** [Teaser](https://x.com/EremosCore/status/1949154939923833239)
+> ⚙️ **Agent-001 Coming Soon** [Teaser](https://x.com/EremosCore/status/1949154939923833239)
 
 ---
 
-## Features
+## 🚀 Features
 
 - **Modular Agents** - Scoped logic for detecting wallet activity, contract spawns, and anomalies  
 - **Signal Emission** - Structured signals for logging, alerting, or downstream use  
@@ -36,7 +36,7 @@ Modular and extendable by design.*
 
 ---
 
-## Example Signal
+## 📡 Example Signal
 
 An example signal emitted by an agent detecting a live token deployment:
 
@@ -60,19 +60,19 @@ An example signal emitted by an agent detecting a live token deployment:
 
 ---
 
-## Signal Confidence
+## 🎯 Signal Confidence
 
 Each emitted signal includes a `confidence` score (0–1) based on behavioral heuristics:
-- CEX-origin funding (e.g. Kraken, Coinbase)
-- Time between funding → deploy
-- Wallet linkage density (bundled activity)
-- Token metadata validation
+* ✅ CEX-origin funding (e.g. Kraken, Coinbase)
+* ⏱️ Rapid time between funding → deploy
+* 🧠 Wallet linkage density
+* 📦 Token metadata validation
 
 Confidence is computed via agent-side scoring and logged alongside the signal.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - **Frontend:** Next.js, Tailwind CSS
 - **Backend:** Node.js (TypeScript-based agent runner)
@@ -81,7 +81,9 @@ Confidence is computed via agent-side scoring and logged alongside the signal.
 
 ---
 
-## Getting Started
+##❓Getting Started
+
+Clone the repo and install dependencies:
 
 ```bash
 git clone https://github.com/EremosCore/Eremos.git
@@ -98,34 +100,40 @@ npm run dev
 
 ---
 
-## Key Folders
+## 📂Key Folders
 
-- `/agents` - Agent templates + logic  
-- `/utils` - Shared signal/logging utilities  
-- `/types` - TypeScript interfaces + definitions  
-- `/scripts` - Bootstrap and dev scripts  
-- `/docs` - Swarm structure, architecture, & our artwork/official whitepaper
-
----
-
-## Contributing
-
-We’re open to contributors.  
-If you are experienced in TypeScript and like agent-based systems, check `example.ts` and build your own observer.
-If you're a designer, artist, or just have ideas that fit the mythos - send us a DM on Twitter. [@EremosCore](https://x.com/EremosCore)
+| Folder     | Description                                        |
+| ---------- | -------------------------------------------------- |
+| `/agents`  | Agent templates and logic                          |
+| `/utils`   | Shared signal/logging utilities                    |
+| `/types`   | TypeScript interfaces and definitions              |
+| `/scripts` | Dev/bootstrap scripts                              |
+| `/docs`    | Architecture, swarm structure, artwork, whitepaper |
 
 ---
 
-## License
+## 🤝 Contributing
 
-MIT © Eremos
+We welcome contributors!
+
+* **Devs**: Check out `example.ts` and create a new agent observer
+* **Artists/Designers**: DM us if you vibe with the mythos
+* **Writers**: Help improve docs or propose better onboarding
+
+👉 **X DM →** [@EremosCore](https://x.com/EremosCore)
 
 ---
 
-## Links
+## 📜 License
 
-- **Twitter/X:** [@EremosCore](https://x.com/EremosCore)
-- **Website:** [Eremos.io](https://www.eremos.io/)
-- **Whitepaper:** [v1.0 PDF](docs/whitepaper.pdf)
+MIT © Eremos Core Team
+
+---
+
+## 🔗 Links
+
+* 🐦 **Twitter/X:** [@EremosCore](https://x.com/EremosCore)
+* 🌐 **Website:** [Eremos.io](https://www.eremos.io/)
+* 📝 **Whitepaper:** [v1.0 PDF](docs/whitepaper.pdf)
 
 _Maintained by the Eremos Core team 💛._
